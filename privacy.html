@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ServerTools</title>
+<meta name="description" content="Privacy Policy for the ServerTools Discord bot: what data it handles, why, how long, and your rights.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <div class="brand"><span class="dot"></span> ServerTools</div>
+    <nav class="site">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 26 November 2026</p>
+
+  <p>This policy explains what data the <strong>ServerTools</strong> Discord bot (the "Bot") handles, why, how long it is kept, and how to have it removed. The Bot is operated by <strong>pirxcy</strong> (the "Operator"), who is the data controller for the purposes of the UK GDPR and EU GDPR.</p>
+
+  <div class="card">
+    <h2>Short version</h2>
+    <ul>
+      <li>The Bot reads messages in servers it is configured for, in order to run the filters that server's admins switched on. It does <strong>not</strong> store a permanent log of your messages.</li>
+      <li>It stores server configuration — IDs for guilds, channels, roles and specific opted-in users — on the Operator's own machine.</li>
+      <li>No data is sold, rented or used for advertising or model training.</li>
+      <li>Remove the Bot from your server, or email <a href="mailto:icloud@pirxcy.dev">icloud@pirxcy.dev</a>, and the server's stored data is deleted.</li>
+    </ul>
+  </div>
+
+  <h2>1. Data the Bot processes</h2>
+
+  <h3>a. Message content (transient)</h3>
+  <p>When a server has moderation scopes enabled, the Bot inspects messages sent in that server to detect profanity, blocked links, GIFs, spam, near-duplicate flooding and mass mentions. Message content is held <strong>in memory only</strong>, for the short rolling window the detectors need, and is discarded when that window passes or when the Bot restarts. It is not written to a database and not retained as a message archive.</p>
+
+  <h3>b. Deleted and edited messages (short-lived cache)</h3>
+  <p>To support snipe-style moderation commands, the most recent deleted and edited messages in a channel may be cached in memory. This cache is volatile, size-limited and lost on restart.</p>
+
+  <h3>c. Server configuration (stored)</h3>
+  <p>The following is stored on disk so settings survive restarts:</p>
+  <ul>
+    <li>guild (server) IDs and the moderation scopes enabled for them;</li>
+    <li>log channel and censor channel IDs;</li>
+    <li>filter thresholds (spam counts, time windows, profanity intensity levels, strike decay);</li>
+    <li>role and user IDs explicitly configured by admins — anti-nuke immune IDs, quarantine role, opted-in reaction lists, and rejoin-block lists;</li>
+    <li>roster / clan panel entries where a server uses that feature, which may include Discord user IDs and in-game usernames supplied by members;</li>
+    <li>anti-nuke snapshots of channel, role and permission structure, kept so a nuked server can be restored.</li>
+  </ul>
+
+  <h3>d. Audit log and moderation events</h3>
+  <p>The Bot receives Discord audit-log events (bans, kicks, channel and role deletions, invite creation, bot activity) and member-join events for the servers it is in, and uses them to detect and contain destructive behaviour. Resulting moderation actions may be posted to the log channel your admins configured.</p>
+
+  <h3>e. Operational diagnostics</h3>
+  <p>Errors and crashes produce technical logs and may be sent to the Operator as a private alert. These contain stack traces and may incidentally include IDs; they are not used for profiling.</p>
+
+  <h2>2. Data the Bot does NOT collect</h2>
+  <ul>
+    <li>No payment or financial data — the Bot is free and has no purchases.</li>
+    <li>No passwords, email addresses, phone numbers, IP addresses or location data.</li>
+    <li>No direct messages between users.</li>
+    <li>No browsing history, device fingerprints, advertising identifiers or tracking cookies.</li>
+    <li>No voice or video content.</li>
+  </ul>
+
+  <h2>3. Why the Bot processes this data (lawful basis)</h2>
+  <p>Processing is carried out on the basis of <strong>legitimate interests</strong> (UK/EU GDPR Art. 6(1)(f)): protecting Discord servers and their members from raids, nukes, spam and abuse, and delivering the moderation features a server's administrators asked for. The data used is the minimum needed for that purpose, and the Bot is not used to build profiles of individuals.</p>
+  <p>Where a member voluntarily submits information to an optional feature (for example a roster entry), that processing is based on their <strong>consent</strong>, given by submitting it.</p>
+
+  <h2>4. Retention</h2>
+  <ul>
+    <li><strong>Message content, deleted/edit caches, spam counters:</strong> memory only — minutes at most, and cleared on restart.</li>
+    <li><strong>Server configuration, roster entries, rejoin-block lists:</strong> kept while the Bot remains in the server, then deleted on request or during routine cleanup after removal.</li>
+    <li><strong>Anti-nuke snapshots:</strong> kept and refreshed while the Bot is in the server so restoration stays possible; deleted with the rest of the server's configuration.</li>
+    <li><strong>Error logs:</strong> short-term, kept only as long as useful for debugging.</li>
+  </ul>
+
+  <h2>5. Storage and security</h2>
+  <p>Data is stored on hardware controlled by the Operator, not on a third-party analytics or marketing platform. Access is limited to the Operator. The Bot's source repository is private. Reasonable technical measures are taken to protect the data, but no system can be guaranteed absolutely secure.</p>
+
+  <h2>6. Sharing and disclosure</h2>
+  <p>Data is <strong>not</strong> sold, rented, traded, used for advertising, or used to train machine-learning models. It is only disclosed:</p>
+  <ul>
+    <li>to Discord, inherently, as the platform the Bot operates on (see the <a href="https://discord.com/privacy" rel="noopener">Discord Privacy Policy</a>);</li>
+    <li>within your own server, where the Bot posts moderation output to the log channel your admins configured;</li>
+    <li>where required by law or to respond to a valid legal request;</li>
+    <li>where strictly necessary to protect servers from an active, ongoing attack.</li>
+  </ul>
+
+  <h2>7. Children</h2>
+  <p>The Bot is not directed at children under the minimum age Discord permits in their country (13+, or higher where local law requires). The Operator does not knowingly process data belonging to anyone below that age. If you believe such data is held, email the address below and it will be deleted.</p>
+
+  <h2>8. Your rights</h2>
+  <p>Under the UK/EU GDPR and similar laws you may request: access to your data, correction, deletion, restriction of processing, objection to processing, and portability. You may also complain to your local data protection authority (in the UK, the <a href="https://ico.org.uk" rel="noopener">ICO</a>).</p>
+
+  <h3>How to exercise them</h3>
+  <ul>
+    <li><strong>Delete a server's data:</strong> remove the Bot from the server, or email the request with that server's ID.</li>
+    <li><strong>Delete or access your personal entries</strong> (for example a roster record, or an opted-in user list): email from an account you can verify, including your Discord user ID and the server concerned.</li>
+    <li><strong>Contact:</strong> <a href="mailto:icloud@pirxcy.dev">icloud@pirxcy.dev</a></li>
+  </ul>
+  <p>Requests are answered as quickly as reasonably possible, and in any event within one month.</p>
+
+  <h2>9. International transfers</h2>
+  <p>The Bot is operated from the United Kingdom. Discord, as the platform, processes data in the United States and elsewhere under its own safeguards.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>This policy may be updated. The "Last updated" date above will change, and the current version is always published on this page. Material changes will be announced where reasonably practicable.</p>
+
+  <h2>11. Contact</h2>
+  <p>Data controller: pirxcy — <a href="mailto:icloud@pirxcy.dev">icloud@pirxcy.dev</a> — <a href="https://pirxcy.dev" rel="noopener">pirxcy.dev</a></p>
+
+  <footer class="site">
+    ServerTools is an independent project and is not affiliated with, endorsed by, or sponsored by Discord Inc.
+    &nbsp;·&nbsp; <a href="terms.html">Terms of Service</a>
+  </footer>
+
+</div>
+</body>
+</html>
